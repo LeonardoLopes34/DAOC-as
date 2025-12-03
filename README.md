@@ -63,3 +63,11 @@ npx json-server --watch db.json --port 3001
 ```bash
 npm start
 ```
+
+
+
+
+
+## Video Explicativo
+
+https://drive.google.com/drive/folders/19b3q2dQM4F4UVlGxEgp4h4iV6GCxuNsw?usp=sharing
